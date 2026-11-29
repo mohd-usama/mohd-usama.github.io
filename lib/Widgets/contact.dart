@@ -118,7 +118,7 @@ class _ContactSectionState extends State<ContactSection> {
           context,
           icon: Icons.location_on_rounded,
           title: "Location",
-          value: "New Delhi, India (Available for Global Remote)",
+          value: "Delhi NCR, India (Available for Global Remote)",
         ),
 
         const SizedBox(height: 32),
@@ -145,7 +145,7 @@ class _ContactSectionState extends State<ContactSection> {
               context,
               icon: Icons.work_rounded,
               label: "LinkedIn",
-              onTap: () => openWebsite("https://linkedin.com/in/mohdusama"),
+              onTap: () => openWebsite("https://linkedin.com/in/mohd-usama-934b1a200/"),
             ),
             _socialIconBtn(
               context,

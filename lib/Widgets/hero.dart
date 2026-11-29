@@ -174,7 +174,7 @@ class HeroSection extends StatelessWidget {
             pause: const Duration(milliseconds: 1500),
             animatedTexts: [
               TypewriterAnimatedText(
-                "Senior Mobile App Developer",
+                "Flutter & Mobile App Developer",
                 textStyle: TextStyle(
                   fontSize: isMobile ? 24 : 36,
                   fontWeight: FontWeight.w800, // FIX: extrabold -> w800
@@ -185,7 +185,7 @@ class HeroSection extends StatelessWidget {
                 textAlign: isMobile ? TextAlign.center : TextAlign.start,
               ),
               TypewriterAnimatedText(
-                "Flutter & Cross-Platform Specialist",
+                "Android, iOS & Web Specialist",
                 textStyle: TextStyle(
                   fontSize: isMobile ? 24 : 36,
                   fontWeight: FontWeight.w800,
@@ -196,7 +196,7 @@ class HeroSection extends StatelessWidget {
                 textAlign: isMobile ? TextAlign.center : TextAlign.start,
               ),
               TypewriterAnimatedText(
-                "Logistics & Offline-First Engineer",
+                "Firebase & Clean Architecture",
                 textStyle: TextStyle(
                   fontSize: isMobile ? 24 : 36,
                   fontWeight: FontWeight.w800,
@@ -214,7 +214,7 @@ class HeroSection extends StatelessWidget {
 
         // Subtitle / Summary
         Text(
-          "Architecting high-performance, enterprise-grade mobile and web applications with Flutter, Dart, clean state management, and robust offline synchronizations.",
+          "Flutter Developer with 4+ years of experience building Android, iOS, and Web apps using Dart, Firebase, and REST APIs. Delivered 15+ production applications with real-time calling, payment integrations, and end-to-end Play Store and App Store releases.",
           style: Theme.of(context).textTheme.bodyLarge?.copyWith(
             fontSize: isMobile ? 15 : 17,
           ),

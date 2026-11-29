@@ -165,6 +165,18 @@ class _SkillsSectionState extends State<SkillsSection> {
       "color": const Color(0xFF38BDF8),
     },
     {
+      "name": "Cashfree Payments",
+      "category": "Integrations",
+      "icon": Icons.account_balance_wallet_rounded,
+      "color": const Color(0xFF10B981),
+    },
+    {
+      "name": "Agora & WebRTC (Real-Time Calling)",
+      "category": "Integrations",
+      "icon": Icons.video_call_rounded,
+      "color": const Color(0xFFA855F7),
+    },
+    {
       "name": "Google Maps API",
       "category": "Integrations",
       "icon": Icons.map_rounded,

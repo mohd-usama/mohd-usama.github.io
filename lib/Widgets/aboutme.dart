@@ -70,6 +70,11 @@ class _AboutMeSectionState extends State<AboutMeSection> {
             key: widget.experienceKey,
             child: _buildExperienceTimeline(context, isMobile),
           ),
+
+          SizedBox(height: isMobile ? 32 : 46),
+
+          // Education & Certifications
+          _buildEducationAndCertifications(context, isMobile),
         ],
       ),
     );
@@ -551,7 +556,7 @@ class _AboutMeSectionState extends State<AboutMeSection> {
       ("11", "", Colors.transparent),
       ("12", "  Future<AppRelease> buildProductionApp() async {", Color(0xFFA855F7)),
       ("13", "    return AppRelease(", Color(0xFF38BDF8)),
-      ("14", "      platforms: ['iOS', 'Android'],", Color(0xFFFFB703)),
+      ("14", "      platforms: ['iOS', 'Android', 'Web'],", Color(0xFFFFB703)),
       ("15", "      tools: ['Cursor AI', 'Antigravity IDE'],", Color(0xFFFFB703)),
       ("16", "      architecture: 'Clean Architecture',", Color(0xFF10B981)),
       ("17", "      stateManagement: ['GetX', 'Riverpod', 'BLoC'],", Color(0xFF10B981)),
@@ -711,7 +716,7 @@ class _AboutMeSectionState extends State<AboutMeSection> {
 
         // Body Text 1
         Text(
-          "I am a Mobile App Developer experienced in architecting and delivering high-performance cross-platform mobile and web applications. My focus lies in full-stack mobile development using Flutter, Dart, and Firebase (Auth, Firestore, FCM), covering clean architecture, responsive UI, backend logic, and production store releases.",
+          "I am a Flutter & Mobile App Developer with 4+ years of experience architecting and delivering high-performance cross-platform mobile and web applications. My expertise spans Flutter, Dart, and Firebase (Auth, Firestore, FCM, Cloud Functions), with clean architecture, responsive UI, backend logic, and production store releases.",
           style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                 fontSize: 14.5,
                 height: 1.6,
@@ -724,7 +729,7 @@ class _AboutMeSectionState extends State<AboutMeSection> {
 
         // Body Text 2
         Text(
-          "Over my career across Creators Mind and Sagar Informatics, I have delivered 15+ production apps across iOS & Android using GetX, Riverpod, BLoC, and Provider, integrating REST APIs, Firebase Cloud Functions, Google Maps, and AI-assisted workflows (Cursor AI, Antigravity IDE).",
+          "Over my career at Creators Mind and Sagar Informatics, I have engineered and shipped 15+ production applications across Android, iOS, and Web using BLoC, GetX, Provider, and Riverpod. Hands-on with Razorpay, Google Maps, Agora & WebRTC real-time audio/video calling, and AI-assisted workflows (Cursor AI, Antigravity IDE).",
           style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                 fontSize: 14.5,
                 height: 1.6,
@@ -816,64 +821,66 @@ class _AboutMeSectionState extends State<AboutMeSection> {
       {
         "role": "Mobile App Developer",
         "company": "Creators Mind",
-        "location": "Noida, Sector 63",
+        "location": "Noida, India",
         "period": "Jun 2026 — Present",
         "type": "Full-Time",
         "achievements": [
-          "Building full-stack mobile apps end-to-end using Flutter and Firebase (Auth, Firestore, FCM), covering architecture, UI, backend logic, and releases.",
-          "Built 4 production apps using GetX and Riverpod, with Firebase Cloud Functions for backend logic and Clean Architecture.",
-          "Accelerated development and debugging using AI-assisted tools (Cursor AI, Antigravity IDE).",
+          "Architected and built end-to-end mobile applications using Flutter, GetX, Riverpod, and Firebase (Auth, Firestore, FCM, Cloud Functions), owning UI, state management, and deployment.",
+          "Developed a responsive Flutter Web Admin Panel powered by Firebase Firestore for real-time data management, monitoring, and user administration.",
+          "Accelerated feature delivery, code refactoring, and debugging workflows using AI-assisted tools (Cursor AI, Antigravity IDE), reducing turnaround time on complex modules.",
         ],
         "skills": [
           "Flutter",
-          "Firebase",
-          "Firestore",
-          "FCM",
           "GetX",
           "Riverpod",
+          "Firebase (Auth, Firestore, FCM)",
           "Cloud Functions",
           "Clean Architecture",
+          "Flutter Web Admin",
           "Cursor AI",
+          "Antigravity IDE",
         ],
       },
       {
         "role": "Mobile App Developer",
         "company": "Sagar Informatics Private Limited",
-        "location": "Noida, Sector 142",
+        "location": "Noida, India",
         "period": "Feb 2023 — Apr 2026",
         "type": "Full-Time",
         "achievements": [
-          "Delivered 15+ Flutter apps (iOS & Android) using Provider, GetX, BLoC, with REST APIs, Firebase, and Google Maps.",
-          "Managed end-to-end releases on Google Play Store and Apple App Store, including updates and post-release support.",
+          "Engineered and delivered 15+ production Flutter applications across Android and iOS using BLoC, Provider, and GetX following Clean Architecture principles.",
+          "Integrated key third-party services including Razorpay payments, Google Maps API, REST APIs, Firebase, and Sqflite for smooth real-time and offline-capable user experiences.",
+          "Owned end-to-end release lifecycles on Google Play Store and Apple App Store, handling app signing, store compliance, updates, and post-launch maintenance.",
         ],
         "skills": [
-          "Flutter",
-          "iOS & Android",
+          "Flutter (Android & iOS)",
+          "BLoC",
           "Provider",
           "GetX",
-          "BLoC",
+          "Clean Architecture",
+          "Razorpay",
+          "Google Maps API",
           "REST APIs",
           "Firebase",
-          "Google Maps",
+          "Sqflite",
           "Play Store & App Store",
         ],
       },
       {
-        "role": "Android Developer Intern & Flutter Trainee (OJT)",
+        "role": "Android Developer Intern & Flutter Trainee",
         "company": "Sagar Informatics Private Limited",
-        "location": "New Delhi",
+        "location": "New Delhi, India",
         "period": "Sep 2021 — Feb 2023",
-        "type": "OJT",
+        "type": "Internship / OJT",
         "achievements": [
-          "Started with Android (Java) development, then moved to Flutter, contributing to live client projects using state management, REST APIs, and Firebase.",
+          "Developed native Android (Java) modules before transitioning to Flutter, contributing to live client projects with REST APIs, Firebase, and state management.",
         ],
         "skills": [
-          "Android (Java)",
+          "Android Native (Java)",
           "Flutter",
-          "State Management",
           "REST APIs",
           "Firebase",
-          "Client Projects",
+          "State Management",
         ],
       },
     ];
@@ -1079,6 +1086,277 @@ class _AboutMeSectionState extends State<AboutMeSection> {
             );
           },
         ),
+      ],
+    );
+  }
+
+  Widget _buildEducationAndCertifications(BuildContext context, bool isMobile) {
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+
+    final educationList = [
+      {
+        "degree": "Bachelor of Computer Applications (BCA)",
+        "institution": "Indira Gandhi National Open University (IGNOU)",
+        "location": "New Delhi",
+        "period": "2016 — 2020",
+        "icon": Icons.school_rounded,
+        "color": const Color(0xFF38BDF8),
+      },
+      {
+        "degree": "Senior Secondary (12th)",
+        "institution": "CBSE Board",
+        "location": "New Delhi",
+        "period": "2016",
+        "icon": Icons.account_balance_rounded,
+        "color": const Color(0xFF6366F1),
+      },
+      {
+        "degree": "Secondary (10th)",
+        "institution": "CBSE Board",
+        "location": "New Delhi",
+        "period": "2014",
+        "icon": Icons.menu_book_rounded,
+        "color": const Color(0xFFA855F7),
+      },
+    ];
+
+    final certificationsList = [
+      {
+        "title": "Core Java Training & Certification",
+        "institution": "Aptron Institute",
+        "location": "Noida, India",
+        "period": "Oct 2020 — Apr 2021",
+        "icon": Icons.verified_rounded,
+        "color": const Color(0xFF10B981),
+      },
+    ];
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Center(
+          child: Column(
+            children: [
+              Text(
+                "Education & Certifications",
+                style: TextStyle(
+                  fontSize: isMobile ? 20 : 26,
+                  fontWeight: FontWeight.bold,
+                  letterSpacing: -0.5,
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                "Academic background and professional technical certifications",
+                style: TextStyle(
+                  fontSize: 13,
+                  color: isDark ? const Color(0xFF94A3B8) : const Color(0xFF64748B),
+                ),
+                textAlign: TextAlign.center,
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 22),
+        if (isMobile)
+          Column(
+            children: [
+              _buildEduSubSection(context, isDark, "Education", Icons.school_rounded, educationList),
+              const SizedBox(height: 16),
+              _buildCertSubSection(context, isDark, "Certifications", Icons.workspace_premium_rounded, certificationsList),
+            ],
+          )
+        else
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                flex: 6,
+                child: _buildEduSubSection(context, isDark, "Education", Icons.school_rounded, educationList),
+              ),
+              const SizedBox(width: 20),
+              Expanded(
+                flex: 4,
+                child: _buildCertSubSection(context, isDark, "Certifications", Icons.workspace_premium_rounded, certificationsList),
+              ),
+            ],
+          ),
+      ],
+    );
+  }
+
+  Widget _buildEduSubSection(
+    BuildContext context,
+    bool isDark,
+    String title,
+    IconData icon,
+    List<Map<String, dynamic>> items,
+  ) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            Icon(icon, size: 18, color: const Color(0xFF38BDF8)),
+            const SizedBox(width: 8),
+            Text(
+              title,
+              style: const TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 12),
+        ...items.map((item) {
+          final color = item["color"] as Color;
+          return Padding(
+            padding: const EdgeInsets.only(bottom: 12),
+            child: GlassContainer(
+              padding: const EdgeInsets.all(14),
+              borderRadius: 14,
+              borderColor: color.withValues(alpha: 0.25),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Container(
+                    padding: const EdgeInsets.all(8),
+                    decoration: BoxDecoration(
+                      color: color.withValues(alpha: 0.15),
+                      shape: BoxShape.circle,
+                    ),
+                    child: Icon(
+                      item["icon"] as IconData,
+                      size: 16,
+                      color: color,
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          item["degree"] as String,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                        const SizedBox(height: 3),
+                        Text(
+                          item["institution"] as String,
+                          style: TextStyle(
+                            fontSize: 12.5,
+                            color: color,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          "${item["location"]} • ${item["period"]}",
+                          style: TextStyle(
+                            fontSize: 11.5,
+                            color: isDark ? const Color(0xFF94A3B8) : const Color(0xFF64748B),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          );
+        }),
+      ],
+    );
+  }
+
+  Widget _buildCertSubSection(
+    BuildContext context,
+    bool isDark,
+    String title,
+    IconData icon,
+    List<Map<String, dynamic>> items,
+  ) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            Icon(icon, size: 18, color: const Color(0xFF10B981)),
+            const SizedBox(width: 8),
+            Text(
+              title,
+              style: const TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 12),
+        ...items.map((item) {
+          final color = item["color"] as Color;
+          return Padding(
+            padding: const EdgeInsets.only(bottom: 12),
+            child: GlassContainer(
+              padding: const EdgeInsets.all(14),
+              borderRadius: 14,
+              borderColor: color.withValues(alpha: 0.25),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Container(
+                    padding: const EdgeInsets.all(8),
+                    decoration: BoxDecoration(
+                      color: color.withValues(alpha: 0.15),
+                      shape: BoxShape.circle,
+                    ),
+                    child: Icon(
+                      item["icon"] as IconData,
+                      size: 16,
+                      color: color,
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          item["title"] as String,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                        const SizedBox(height: 3),
+                        Text(
+                          item["institution"] as String,
+                          style: TextStyle(
+                            fontSize: 12.5,
+                            color: color,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          "${item["location"]} • ${item["period"]}",
+                          style: TextStyle(
+                            fontSize: 11.5,
+                            color: isDark ? const Color(0xFF94A3B8) : const Color(0xFF64748B),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          );
+        }),
       ],
     );
   }
