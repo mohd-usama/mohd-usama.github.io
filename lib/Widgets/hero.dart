@@ -196,7 +196,7 @@ class HeroSection extends StatelessWidget {
                 textAlign: isMobile ? TextAlign.center : TextAlign.start,
               ),
               TypewriterAnimatedText(
-                "Firebase & Clean Architecture",
+                "Firebase, Node.js, Next.js & AI APIs",
                 textStyle: TextStyle(
                   fontSize: isMobile ? 24 : 36,
                   fontWeight: FontWeight.w800,
@@ -214,7 +214,7 @@ class HeroSection extends StatelessWidget {
 
         // Subtitle / Summary
         Text(
-          "Flutter Developer with 4+ years of experience building Android, iOS, and Web apps using Dart, Firebase, and REST APIs. Delivered 15+ production applications with real-time calling, payment integrations, and end-to-end Play Store and App Store releases.",
+          "Flutter Developer with 4+ years of experience delivering 15+ production applications across Android, iOS, and Web using Dart, Firebase, and RESTful APIs. Proficient in Clean Architecture and state management (BLoC/Cubit, Riverpod, GetX, Provider), with full-stack experience in Node.js, MongoDB, React.js, Next.js, and OpenAI/Gemini APIs.",
           style: Theme.of(context).textTheme.bodyLarge?.copyWith(
             fontSize: isMobile ? 15 : 17,
           ),

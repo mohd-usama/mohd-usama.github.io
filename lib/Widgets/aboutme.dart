@@ -548,10 +548,10 @@ class _AboutMeSectionState extends State<AboutMeSection> {
       ("03", "  final String name = 'Mohd Usama';", Color(0xFFE2E8F0)),
       ("04", "  final String currentCompany = 'Creators Mind';", Color(0xFFE2E8F0)),
       ("05", "  final List<String> coreStack = [", Color(0xFFE2E8F0)),
-      ("06", "    'Flutter & Dart', 'Firebase (Auth/Firestore/FCM)',", Color(0xFF10B981)),
-      ("07", "    'GetX, Riverpod, BLoC, Provider',", Color(0xFF10B981)),
-      ("08", "    'Cloud Functions & Clean Architecture',", Color(0xFF10B981)),
-      ("09", "    'REST APIs, Google Maps, App Stores',", Color(0xFF10B981)),
+      ("06", "    'Flutter & Dart', 'Next.js & React.js',", Color(0xFF10B981)),
+      ("07", "    'Node.js, Express.js, MongoDB, Firebase',", Color(0xFF10B981)),
+      ("08", "    'BLoC/Cubit, Riverpod, GetX, Provider',", Color(0xFF10B981)),
+      ("09", "    'OpenAI & Gemini APIs, Agora, Razorpay',", Color(0xFF10B981)),
       ("10", "  ];", Color(0xFFE2E8F0)),
       ("11", "", Colors.transparent),
       ("12", "  Future<AppRelease> buildProductionApp() async {", Color(0xFFA855F7)),
@@ -559,7 +559,7 @@ class _AboutMeSectionState extends State<AboutMeSection> {
       ("14", "      platforms: ['iOS', 'Android', 'Web'],", Color(0xFFFFB703)),
       ("15", "      tools: ['Cursor AI', 'Antigravity IDE'],", Color(0xFFFFB703)),
       ("16", "      architecture: 'Clean Architecture',", Color(0xFF10B981)),
-      ("17", "      stateManagement: ['GetX', 'Riverpod', 'BLoC'],", Color(0xFF10B981)),
+      ("17", "      stateManagement: ['BLoC/Cubit', 'Riverpod', 'GetX'],", Color(0xFF10B981)),
       ("18", "    );", Color(0xFF38BDF8)),
       ("19", "  }", Color(0xFFA855F7)),
       ("20", "}", Color(0xFF38BDF8)),
@@ -716,7 +716,7 @@ class _AboutMeSectionState extends State<AboutMeSection> {
 
         // Body Text 1
         Text(
-          "I am a Flutter & Mobile App Developer with 4+ years of experience architecting and delivering high-performance cross-platform mobile and web applications. My expertise spans Flutter, Dart, and Firebase (Auth, Firestore, FCM, Cloud Functions), with clean architecture, responsive UI, backend logic, and production store releases.",
+          "I am a Flutter Developer with 4+ years of experience delivering 15+ production applications across Android, iOS, and Web using Dart, Firebase, and RESTful APIs. Proficient in Clean Architecture and state management (BLoC/Cubit, Riverpod, GetX, Provider), with full-stack experience in Node.js, Express.js, MongoDB, React.js, and Next.js.",
           style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                 fontSize: 14.5,
                 height: 1.6,
@@ -729,7 +729,7 @@ class _AboutMeSectionState extends State<AboutMeSection> {
 
         // Body Text 2
         Text(
-          "Over my career at Creators Mind and Sagar Informatics, I have engineered and shipped 15+ production applications across Android, iOS, and Web using BLoC, GetX, Provider, and Riverpod. Hands-on with Razorpay, Google Maps, Agora & WebRTC real-time audio/video calling, and AI-assisted workflows (Cursor AI, Antigravity IDE).",
+          "Skilled in integrating OpenAI and Gemini APIs, Agora/WebRTC real-time calling, Google OAuth 2.0 & Business Profile APIs, Razorpay, Cashfree, and Google Maps. Experienced in managing end-to-end releases across Google Play Store, Apple App Store, Firebase Hosting, and Vercel using AI-assisted workflows (Cursor AI, Antigravity IDE).",
           style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                 fontSize: 14.5,
                 height: 1.6,
@@ -752,13 +752,13 @@ class _AboutMeSectionState extends State<AboutMeSection> {
           alignment: isMobile ? WrapAlignment.center : WrapAlignment.start,
           children: const [
             _FeaturePill(icon: Icons.flutter_dash_rounded, label: "Flutter & Dart"),
+            _FeaturePill(icon: Icons.web_rounded, label: "React.js & Next.js"),
+            _FeaturePill(icon: Icons.dns_rounded, label: "Node.js & MongoDB"),
             _FeaturePill(icon: Icons.cloud_done_rounded, label: "Firebase & Cloud Functions"),
-            _FeaturePill(icon: Icons.architecture_rounded, label: "Clean Architecture"),
-            _FeaturePill(icon: Icons.account_tree_rounded, label: "GetX • Riverpod • BLoC"),
-            _FeaturePill(icon: Icons.map_rounded, label: "Google Maps & REST APIs"),
-            _FeaturePill(icon: Icons.rocket_launch_rounded, label: "Play Store & App Store"),
-            _FeaturePill(icon: Icons.auto_awesome_rounded, label: "AI-Assisted Dev"),
-            _FeaturePill(icon: Icons.school_rounded, label: "Node.js • Express • Mongo (Learning)"),
+            _FeaturePill(icon: Icons.account_tree_rounded, label: "BLoC/Cubit • Riverpod • GetX"),
+            _FeaturePill(icon: Icons.auto_awesome_rounded, label: "OpenAI & Gemini APIs"),
+            _FeaturePill(icon: Icons.video_call_rounded, label: "Agora • Razorpay • Maps"),
+            _FeaturePill(icon: Icons.rocket_launch_rounded, label: "Play Store, App Store & Vercel"),
           ],
         ),
       ],
@@ -1103,20 +1103,12 @@ class _AboutMeSectionState extends State<AboutMeSection> {
         "color": const Color(0xFF38BDF8),
       },
       {
-        "degree": "Senior Secondary (12th)",
+        "degree": "Senior Secondary",
         "institution": "CBSE Board",
         "location": "New Delhi",
         "period": "2016",
         "icon": Icons.account_balance_rounded,
         "color": const Color(0xFF6366F1),
-      },
-      {
-        "degree": "Secondary (10th)",
-        "institution": "CBSE Board",
-        "location": "New Delhi",
-        "period": "2014",
-        "icon": Icons.menu_book_rounded,
-        "color": const Color(0xFFA855F7),
       },
     ];
 

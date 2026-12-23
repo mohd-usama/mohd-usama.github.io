@@ -24,6 +24,10 @@ class _SkillsSectionState extends State<SkillsSection> {
       "icon": Icons.phone_iphone_rounded,
     },
     {
+      "name": "Web Development",
+      "icon": Icons.web_rounded,
+    },
+    {
       "name": "State & Architecture",
       "icon": Icons.account_tree_rounded,
     },
@@ -32,23 +36,23 @@ class _SkillsSectionState extends State<SkillsSection> {
       "icon": Icons.storage_rounded,
     },
     {
-      "name": "Integrations",
+      "name": "APIs & Integrations",
       "icon": Icons.hub_rounded,
+    },
+    {
+      "name": "Deployment & Hosting",
+      "icon": Icons.rocket_launch_rounded,
     },
     {
       "name": "AI & Tools",
       "icon": Icons.auto_awesome_rounded,
-    },
-    {
-      "name": "Currently Learning",
-      "icon": Icons.school_rounded,
     },
   ];
 
   final List<Map<String, dynamic>> _allSkills = [
     // Mobile Development
     {
-      "name": "Flutter",
+      "name": "Flutter (Android, iOS, Web)",
       "category": "Mobile Development",
       "icon": Icons.flutter_dash_rounded,
       "color": const Color(0xFF02569B),
@@ -71,14 +75,40 @@ class _SkillsSectionState extends State<SkillsSection> {
       "icon": Icons.coffee_rounded,
       "color": const Color(0xFFF58220),
     },
+
+    // Web Development
     {
-      "name": "Play Store & App Store",
-      "category": "Mobile Development",
-      "icon": Icons.publish_rounded,
-      "color": const Color(0xFFA855F7),
+      "name": "React.js",
+      "category": "Web Development",
+      "icon": Icons.web_rounded,
+      "color": const Color(0xFF61DAFB),
+    },
+    {
+      "name": "Next.js",
+      "category": "Web Development",
+      "icon": Icons.layers_rounded,
+      "color": const Color(0xFF38BDF8),
+    },
+    {
+      "name": "JavaScript (ES6+)",
+      "category": "Web Development",
+      "icon": Icons.javascript_rounded,
+      "color": const Color(0xFFF7DF1E),
     },
 
     // State Management & Architecture
+    {
+      "name": "BLoC / Cubit",
+      "category": "State & Architecture",
+      "icon": Icons.account_tree_rounded,
+      "color": const Color(0xFF6366F1),
+    },
+    {
+      "name": "Riverpod",
+      "category": "State & Architecture",
+      "icon": Icons.waves_rounded,
+      "color": const Color(0xFF0EA5E9),
+    },
     {
       "name": "GetX",
       "category": "State & Architecture",
@@ -86,22 +116,10 @@ class _SkillsSectionState extends State<SkillsSection> {
       "color": const Color(0xFFEC4899),
     },
     {
-      "name": "BLoC Pattern",
-      "category": "State & Architecture",
-      "icon": Icons.account_tree_rounded,
-      "color": const Color(0xFF6366F1),
-    },
-    {
       "name": "Provider",
       "category": "State & Architecture",
       "icon": Icons.grid_view_rounded,
       "color": const Color(0xFF10B981),
-    },
-    {
-      "name": "Riverpod",
-      "category": "State & Architecture",
-      "icon": Icons.waves_rounded,
-      "color": const Color(0xFF0EA5E9),
     },
     {
       "name": "Clean Architecture",
@@ -111,6 +129,30 @@ class _SkillsSectionState extends State<SkillsSection> {
     },
 
     // Backend & Database
+    {
+      "name": "Node.js",
+      "category": "Backend & Database",
+      "icon": Icons.terminal_rounded,
+      "color": const Color(0xFF22C55E),
+    },
+    {
+      "name": "Express.js",
+      "category": "Backend & Database",
+      "icon": Icons.alt_route_rounded,
+      "color": const Color(0xFF94A3B8),
+    },
+    {
+      "name": "MongoDB",
+      "category": "Backend & Database",
+      "icon": Icons.data_object_rounded,
+      "color": const Color(0xFF10B981),
+    },
+    {
+      "name": "RESTful APIs",
+      "category": "Backend & Database",
+      "icon": Icons.api_rounded,
+      "color": const Color(0xFF10B981),
+    },
     {
       "name": "Firebase (Auth, Firestore, FCM)",
       "category": "Backend & Database",
@@ -124,69 +166,68 @@ class _SkillsSectionState extends State<SkillsSection> {
       "color": const Color(0xFFF59E0B),
     },
     {
-      "name": "RESTful APIs",
-      "category": "Backend & Database",
-      "icon": Icons.api_rounded,
-      "color": const Color(0xFF10B981),
-    },
-    {
       "name": "Sqflite (SQLite)",
       "category": "Backend & Database",
       "icon": Icons.sd_storage_rounded,
       "color": const Color(0xFF003B5C),
     },
-    {
-      "name": "Node.js (REST APIs)",
-      "category": "Backend & Database",
-      "icon": Icons.terminal_rounded,
-      "color": const Color(0xFF22C55E),
-      "isLearning": true,
-    },
-    {
-      "name": "Express.js",
-      "category": "Backend & Database",
-      "icon": Icons.alt_route_rounded,
-      "color": const Color(0xFF94A3B8),
-      "isLearning": true,
-    },
-    {
-      "name": "MongoDB",
-      "category": "Backend & Database",
-      "icon": Icons.data_object_rounded,
-      "color": const Color(0xFF10B981),
-      "isLearning": true,
-    },
 
-    // Integrations
+    // APIs & Integrations
     {
-      "name": "Razorpay Payment Gateway",
-      "category": "Integrations",
-      "icon": Icons.payments_rounded,
+      "name": "OpenAI API",
+      "category": "APIs & Integrations",
+      "icon": Icons.psychology_alt_rounded,
+      "color": const Color(0xFF10B981),
+    },
+    {
+      "name": "Gemini API",
+      "category": "APIs & Integrations",
+      "icon": Icons.auto_awesome_rounded,
       "color": const Color(0xFF38BDF8),
     },
     {
-      "name": "Cashfree Payments",
-      "category": "Integrations",
-      "icon": Icons.account_balance_wallet_rounded,
-      "color": const Color(0xFF10B981),
-    },
-    {
-      "name": "Agora & WebRTC (Real-Time Calling)",
-      "category": "Integrations",
+      "name": "Agora SDK (Audio/Video)",
+      "category": "APIs & Integrations",
       "icon": Icons.video_call_rounded,
       "color": const Color(0xFFA855F7),
     },
     {
       "name": "Google Maps API",
-      "category": "Integrations",
+      "category": "APIs & Integrations",
       "icon": Icons.map_rounded,
       "color": const Color(0xFF4285F4),
     },
     {
-      "name": "Push Notifications (FCM)",
-      "category": "Integrations",
-      "icon": Icons.notifications_active_rounded,
-      "color": const Color(0xFFF59E0B),
+      "name": "Google OAuth 2.0 & Business Profile",
+      "category": "APIs & Integrations",
+      "icon": Icons.verified_user_rounded,
+      "color": const Color(0xFFEA4335),
+    },
+    {
+      "name": "Razorpay & Cashfree",
+      "category": "APIs & Integrations",
+      "icon": Icons.payments_rounded,
+      "color": const Color(0xFF38BDF8),
+    },
+
+    // Deployment & Hosting
+    {
+      "name": "Google Play Store & App Store",
+      "category": "Deployment & Hosting",
+      "icon": Icons.publish_rounded,
+      "color": const Color(0xFFA855F7),
+    },
+    {
+      "name": "Firebase Hosting",
+      "category": "Deployment & Hosting",
+      "icon": Icons.cloud_upload_rounded,
+      "color": const Color(0xFFFFCA28),
+    },
+    {
+      "name": "Vercel",
+      "category": "Deployment & Hosting",
+      "icon": Icons.bolt_rounded,
+      "color": const Color(0xFF38BDF8),
     },
 
     // AI-Assisted Development & Tools
@@ -249,9 +290,7 @@ class _SkillsSectionState extends State<SkillsSection> {
 
     final filteredSkills = selectedCategoryName == "All Skills"
         ? _allSkills
-        : selectedCategoryName == "Currently Learning"
-            ? _allSkills.where((s) => s["isLearning"] == true).toList()
-            : _allSkills.where((s) => s["category"] == selectedCategoryName).toList();
+        : _allSkills.where((s) => s["category"] == selectedCategoryName).toList();
 
     return Container(
       padding: EdgeInsets.symmetric(
@@ -269,8 +308,8 @@ class _SkillsSectionState extends State<SkillsSection> {
 
           const SizedBox(height: 16),
 
-          // Currently Learning Highlight Banner
-          _buildCurrentlyLearningBanner(context, isMobile),
+          // Full-Stack & AI Capabilities Highlight Banner
+          _buildFullStackBanner(context, isMobile),
 
           const SizedBox(height: 20),
 
@@ -452,14 +491,14 @@ class _SkillsSectionState extends State<SkillsSection> {
     );
   }
 
-  Widget _buildCurrentlyLearningBanner(BuildContext context, bool isMobile) {
+  Widget _buildFullStackBanner(BuildContext context, bool isMobile) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
       decoration: BoxDecoration(
-        color: const Color(0xFF10B981).withValues(alpha: 0.08),
+        color: const Color(0xFF38BDF8).withValues(alpha: 0.08),
         borderRadius: BorderRadius.circular(14),
         border: Border.all(
-          color: const Color(0xFF10B981).withValues(alpha: 0.25),
+          color: const Color(0xFF38BDF8).withValues(alpha: 0.25),
         ),
       ),
       child: Row(
@@ -468,10 +507,10 @@ class _SkillsSectionState extends State<SkillsSection> {
           Container(
             padding: const EdgeInsets.all(5),
             decoration: const BoxDecoration(
-              color: Color(0xFF10B981),
+              color: Color(0xFF38BDF8),
               shape: BoxShape.circle,
             ),
-            child: const Icon(Icons.school_rounded, size: 12, color: Colors.white),
+            child: const Icon(Icons.auto_awesome_rounded, size: 12, color: Colors.white),
           ),
           const SizedBox(width: 8),
           Flexible(
@@ -483,11 +522,11 @@ class _SkillsSectionState extends State<SkillsSection> {
                 ),
                 children: const [
                   TextSpan(
-                    text: "Currently Exploring & Learning: ",
-                    style: TextStyle(fontWeight: FontWeight.bold, color: Color(0xFF10B981)),
+                    text: "Full-Stack & AI Capabilities: ",
+                    style: TextStyle(fontWeight: FontWeight.bold, color: Color(0xFF38BDF8)),
                   ),
                   TextSpan(
-                    text: "Node.js (REST APIs) • Express.js • MongoDB (Backend Expansion)",
+                    text: "Flutter (Mobile & Web) • Next.js & React.js • Node.js & MongoDB • OpenAI & Gemini APIs",
                     style: TextStyle(fontWeight: FontWeight.w500),
                   ),
                 ],
